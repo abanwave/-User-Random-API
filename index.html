@@ -6,6 +6,44 @@
     <title> User-Random</title>
 </head>
 <body>
-    
+    <main class="random-user-app">
+
+    <header class="app-header">
+        <div class="app-intro">
+        <h1>کارت کاربرهای تصادفی</h1>
+        <p>دریافت و نمایش کاربران تصادفی</p>
+        </div>
+
+        <button id="load-btn" type="button">
+        کاربرهای جدید
+        </button>
+    </header>
+
+    <div class="toolbar">
+
+        <div class="filters" role="group" aria-label="فیلتر جنسیت">
+        <button id="filter-all" class="filter-btn active" type="button">
+            همه
+        </button>
+
+        <button id="filter-female" class="filter-btn" type="button">
+            زن
+        </button>
+
+        <button id="filter-male" class="filter-btn" type="button">
+            مرد
+        </button>
+        </div>
+
+        <p id="summary">۰ کاربر نمایش داده شده</p>
+
+    </div>
+
+    <p id="status" role="status" hidden></p>
+
+    <section id="users" aria-label="فهرست کاربران"></section>
+
+    </main>
+
 </body>
 </html>
