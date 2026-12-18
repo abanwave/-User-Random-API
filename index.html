@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> User-Random</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
     <main class="random-user-app">
@@ -11,7 +13,7 @@
     <header class="app-header">
         <div class="app-intro">
         <h1>کارت کاربرهای تصادفی</h1>
-        <p>دریافت و نمایش کاربران تصادفی</p>
+        <p>کاربرها را از اینترنت بگیرید و با فیلتر جنسیت ببینید.</p>
         </div>
 
         <button id="load-btn" type="button">
@@ -39,9 +41,11 @@
 
     </div>
 
-    <p id="status" role="status" hidden></p>
+    <p id="status" class="status" role="status" >درحال بارگذاری...</p>
 
-    <section id="users" aria-label="فهرست کاربران"></section>
+    <section id="users" class="users-grid" aria-label="فهرست کاربران">
+      
+    </section>
 
     </main>
 

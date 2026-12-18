@@ -1,0 +1,273 @@
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("../assets/fonts/Vazirmatn/Vazirmatn-VariableFont_wght.ttf") format("truetype");
+    font-weight: 100 800;
+    font-display: swap;
+}
+
+:root{
+    /*typography*/
+    --font-main: "Vazirmatn" , sans-serif;
+    --font-weight-title: 700;
+    --font-weight-section: 500;
+    --font-weight-paragraph: 400;    
+    /* Font Size */
+    --font-size-title: 28px;
+    --font-size-section: 16px;
+    --font-size-paragraph: 15px;
+    --font-size-small: 14px;
+    --font-size-card-title: 18px;
+    --font-size-email: 13px;
+    /* Line Height */
+    --line-height-title: 48px;
+    --line-height-section: 27px;
+    --line-height-paragraph: 26px;
+    --line-height-small: 24px;
+    --line-height-card-title: 31px;
+    --line-height-email: 22px;
+    /* Colors */
+    --color-bg: #F5F6FB;
+    --color-primary: #4F46E5;
+    --color-text: #1F2437;
+    --color-muted: #6B7280;
+    --color-surface: #FFFFFF;  
+    --color-border: #E4E7F0;
+    --color-active: #EEF0FF;     
+    /* Border Radius */
+    --radius-control: 12px;
+    --radius-group: 14px;
+    --radius-filter: 10px;    
+    --radius-card: 20px;
+    --radius-card: 20px;
+    --radius-pill: 999px;
+    /* Box Shadow */
+    --shadow-primary: 0 6px 16px rgba(79, 70, 229, 0.28);   
+    --shadow-card: 0 8px 24px rgba(31, 36, 55, 0.07);
+    --shadow-card: 0 8px 24px rgba(31, 36, 55, 0.07);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.random-user-app {
+    max-width: 1072px;
+    margin: 40px auto 87px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+/*Header*/
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.app-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.app-intro > h1,
+.app-intro > p {
+    margin: 0;
+}
+
+.app-intro > h1 {
+    font-size: var(--font-size-title);
+    font-weight: var(--font-weight-title);
+    line-height: var(--line-height-title);
+}
+
+.app-intro > p {
+    font-size: var(--font-size-paragraph);
+    font-weight: var(--font-weight-paragraph);
+    line-height: var(--line-height-paragraph);
+    color: var(--color-muted);
+}
+
+.app-header > button {
+    font-size: var(--font-size-section);
+    font-weight: var(--font-weight-section);
+    line-height: var(--line-height-section);
+
+    padding: 10px 24px;
+    border: none;
+    border-radius: 12px;
+
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    border-radius: var(--radius-control);
+    box-shadow: var(--shadow-primary);    
+}
+/*Toolbar*/
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.filters {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-group);
+}
+
+.filter-btn {
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-paragraph);
+    line-height: var(--line-height-small);
+
+    padding: 7px 20px;
+    border: none;
+    border-radius: var(--radius-filter);
+
+    background-color: transparent;
+    color: var(--color-muted);
+}
+
+.filter-btn.active {
+    background-color: var(--color-active);
+    color: var(--color-primary);
+    font-weight: var(--font-weight-section);
+}
+
+.toolbar > p {
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-paragraph);
+    line-height: var(--line-height-small);
+    color: var(--color-muted);
+}
+/*Status*/
+.status {
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-paragraph);
+    line-height: var(--line-height-small);
+    text-align: center;
+    padding: 14px 20px;
+    padding-block: 24px;
+    border-radius: var(--radius-control);
+}
+/*users-grid*/
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.user-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 28px 16px 22px;
+    gap: 8px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+}
+
+.user-card > img {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    border: 4px solid var(--color-active);
+    object-fit: cover;
+}
+
+.user-card > h2 {
+    font-size: var(--font-size-card-title);
+    font-weight: var(--font-weight-title);
+    line-height: var(--line-height-card-title);
+}
+
+.user-card > p {
+    font-size: var(--font-size-paragraph);
+    font-weight: var(--font-weight-paragraph);
+    line-height: var(--line-height-paragraph);
+    color: var(--color-muted);
+}
+
+.user-card > span {
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-section);
+    line-height: var(--line-height-small);
+
+    padding: 2px 14px;
+    border-radius: var(--radius-pill);
+
+    background-color: var(--color-active);
+    color: var(--color-primary);
+}
+
+.user-card > small {
+    font-size: var(--font-size-email);
+    font-weight: var(--font-weight-paragraph);
+    line-height: var(--line-height-email);
+    color: var(--color-muted);
+    overflow-wrap: anywhere;
+}
+/*Responsive*/
+@media (max-width: 600px) {
+    .random-user-app {
+        margin: 24px 16px;
+    }
+
+    .app-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .app-header > button {
+        width: 100%;
+    }
+    .toolbar {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .users-grid {
+        grid-template-columns: 1fr;
+    }
+    .user-card > img {
+        width: 72px;
+        height: 72px;
+    }  
+    .app-intro {
+        text-align: center;
+    }      
+}
+
+@media (min-width: 601px) and (max-width: 1200px) {
+    .random-user-app {
+        margin: 40px 24px 87px;
+    }
+
+    .users-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
