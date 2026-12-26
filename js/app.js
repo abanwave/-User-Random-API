@@ -1,6 +1,6 @@
 const loadBtn = document.querySelector("#load-btn");
 const statusEl = document.querySelector("#status");
-const summaryEl = document.querySelector("#summary");
+const userCount = document.querySelector("#user-count");
 const usersEl = document.querySelector("#users");
 const API_URL = "https://randomuser.me/api/?results=8";
 const femaleBtn = document.querySelector("#filter-female");
@@ -65,6 +65,7 @@ function renderUser(user) {
 /*-----------------------------------------*/
 
 function showUsers(list) {
+    userCount.textContent = list.length;
     usersEl.textContent = "";
         if (list.length === 0) {
             usersEl.textContent = "کاربری پیدا نشد"
