@@ -271,3 +271,13 @@ button {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+.status.loading {
+    color: #2563eb;
+    background-color: #eff6ff;
+}
+
+.status.error {
+    color: #dc2626;
+    background-color: #fef2f2;
+}

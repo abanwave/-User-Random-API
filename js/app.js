@@ -12,6 +12,8 @@ let allUsers = [];
 async function loadUsers(){
     statusEl.textContent = "درحال بارگذاری...";
     statusEl.hidden= false;
+    statusEl.classList.remove("error");
+    statusEl.classList.add("loading");
     try {
         const response = await fetch(API_URL);
         if (!response.ok) throw new Error('HTTP ' + response.status);
@@ -26,7 +28,12 @@ async function loadUsers(){
         showUsers(allUsers);
         setActiveFilter(allBtn);
     } catch (error) {
-        console.log(error)
+        statusEl.classList.remove("loading");
+        statusEl.classList.add("error");
+        statusEl.hidden = false;
+        allUsers = [];
+        usersEl.textContent = "";
+        userCount.textContent = 0;
         statusEl.textContent="اتصال برقرار نشد. اینترنت را بررسی کنید و دوباره امتحان کنید.";
     }
 } 
