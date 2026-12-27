@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> User-Random</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/app.js" defer></script>
+</head>
+<body>
+    <main class="random-user-app">
+
+    <header class="app-header">
+        <div class="app-intro">
+        <h1>کارت کاربرهای تصادفی</h1>
+        <p>کاربرها را از اینترنت بگیرید و با فیلتر جنسیت ببینید.</p>
+        </div>
+
+        <button id="load-btn" type="button">
+        کاربرهای جدید
+        </button>
+    </header>
+
+    <div class="toolbar">
+
+        <div class="filters" role="group" aria-label="فیلتر جنسیت">
+        <button id="filter-all" class="filter-btn active" type="button">
+            همه
+        </button>
+
+        <button id="filter-female" class="filter-btn" type="button">
+            زن
+        </button>
+
+        <button id="filter-male" class="filter-btn" type="button">
+            مرد
+        </button>
+        </div>
+
+        <p id="summary">
+            <span id="user-count">۰</span> کاربر نمایش داده شده
+        </p>
+
+    </div>
+
+    <p id="status" class="status" role="status" hidden ></p>
+
+    <section id="users" class="users-grid" aria-label="فهرست کاربران">
+      
+    </section>
+
+    </main>
+
+</body>
+</html>
